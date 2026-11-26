@@ -1,0 +1,16 @@
+accelerate
+bitsandbytes
+datasets
+matplotlib
+nltk
+notebook
+numpy
+pandas
+pyvi
+rank-bm25
+scikit-learn
+scipy
+sentence-transformers==5.1.1
+torch
+transformers==4.57.6
+google-genai

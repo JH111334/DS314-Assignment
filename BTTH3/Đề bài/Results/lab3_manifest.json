@@ -1,0 +1,56 @@
+{
+  "wiki_sha256": "9749468e89ba0f0e452320225fbfd902548123070a22d804be2b3fe6dc178089",
+  "corpus_sha256": "c9c3cf943936da0f0b3fd4dccf2414a0f5fdc90039cdd8f07ea0234c33009adc",
+  "seed": 42,
+  "corpus_size": 10000,
+  "top_k": 32,
+  "device": "cpu",
+  "bi_model": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+  "bi_revision": "b207367332321f8e44f96e224ef15bc607f4dbf0",
+  "cross_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "cross_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "bi_max_tokens": 256,
+  "cross_max_tokens": 512,
+  "anchor_titles": [
+    "Chinese New Year",
+    "Elon Musk",
+    "Photosynthesis",
+    "Python (programming language)",
+    "United States",
+    "Washington, D.C."
+  ],
+  "packages": {
+    "torch": "2.10.0",
+    "sentence-transformers": "5.1.1",
+    "transformers": "4.57.6",
+    "rank_bm25": "0.2.2",
+    "numpy": "2.3.1",
+    "pandas": "2.3.1"
+  },
+  "homework_queries": [
+    "What television show gave Python its name?",
+    "In which country was Elon Musk born in 1971?",
+    "Which gas do plants use to make sugars in sunlight?",
+    "Why does Chinese New Year not fall on January 1?",
+    "Where are America's national leaders based?",
+    "How do green organisms turn light into stored energy?"
+  ],
+  "candidate_queries": [
+    "What television show gave Python its name?",
+    "Where are America's national leaders based?"
+  ],
+  "candidate_grid": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "latency_repeats": 3,
+  "warmup_runs_per_k": 1,
+  "pool_criteria": {
+    "What television show gave Python its name?": "Nêu chương trình truyền hình được dùng đặt tên cho ngôn ngữ Python.",
+    "Where are America's national leaders based?": "Nêu địa điểm đặt tổng thống, cơ quan chính quyền liên bang Hoa Kỳ; loại trụ sở đảng, lãnh đạo tôn giáo và tiểu bang."
+  },
+  "pool_label_source": "content_review",
+  "pool_labels_sha256": "4bb337347f44bdf7c48a0bd1271708c2adf43b23fcf8961591189c944e5d5fe2"
+}

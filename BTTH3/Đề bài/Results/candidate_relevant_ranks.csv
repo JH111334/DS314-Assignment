@@ -1,0 +1,3 @@
+﻿query,doc_id,bm25_rank,dense_rank,first_dense_k
+What television show gave Python its name?,311,1,1,8
+Where are America's national leaders based?,3486,23,>64,>64
