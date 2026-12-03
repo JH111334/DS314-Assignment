@@ -1,0 +1,1296 @@
+{
+  "docs": 20000,
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "versions": {
+    "torch": "2.10.0+cu128",
+    "faiss": "1.16.0"
+  },
+  "quantized_4bit": true,
+  "study": {
+    "In what year did Albert Einstein receive the Nobel Prize in Physics?": {
+      "LLM-only": "Albert Einstein received the Nobel Prize in Physics in 1921.",
+      "RAG": {
+        "answer": "1921",
+        "top_5": [
+          {
+            "chunk_id": 18728,
+            "doc_id": "2138",
+            "title": "Albert Einstein"
+          },
+          {
+            "chunk_id": 20711,
+            "doc_id": "9254",
+            "title": "Special relativity"
+          },
+          {
+            "chunk_id": 18740,
+            "doc_id": "2138",
+            "title": "Albert Einstein"
+          },
+          {
+            "chunk_id": 34797,
+            "doc_id": "198316",
+            "title": "Wolfgang Paul"
+          },
+          {
+            "chunk_id": 42466,
+            "doc_id": "54370",
+            "title": "Niels Bohr"
+          }
+        ]
+      },
+      "k=64": {
+        "answer": "1921",
+        "top_5": [
+          {
+            "chunk_id": 18728,
+            "doc_id": "2138",
+            "title": "Albert Einstein"
+          },
+          {
+            "chunk_id": 20711,
+            "doc_id": "9254",
+            "title": "Special relativity"
+          },
+          {
+            "chunk_id": 18740,
+            "doc_id": "2138",
+            "title": "Albert Einstein"
+          },
+          {
+            "chunk_id": 34797,
+            "doc_id": "198316",
+            "title": "Wolfgang Paul"
+          },
+          {
+            "chunk_id": 42466,
+            "doc_id": "54370",
+            "title": "Niels Bohr"
+          }
+        ]
+      },
+      "Prompt ngắn": {
+        "answer": "1921",
+        "top_5": [
+          {
+            "chunk_id": 18728,
+            "doc_id": "2138",
+            "title": "Albert Einstein"
+          },
+          {
+            "chunk_id": 20711,
+            "doc_id": "9254",
+            "title": "Special relativity"
+          },
+          {
+            "chunk_id": 18740,
+            "doc_id": "2138",
+            "title": "Albert Einstein"
+          },
+          {
+            "chunk_id": 34797,
+            "doc_id": "198316",
+            "title": "Wolfgang Paul"
+          },
+          {
+            "chunk_id": 42466,
+            "doc_id": "54370",
+            "title": "Niels Bohr"
+          }
+        ]
+      },
+      "Tắt rerank": {
+        "answer": "1921",
+        "top_5": [
+          {
+            "chunk_id": 18728,
+            "doc_id": "2138",
+            "title": "Albert Einstein"
+          },
+          {
+            "chunk_id": 20711,
+            "doc_id": "9254",
+            "title": "Special relativity"
+          },
+          {
+            "chunk_id": 18729,
+            "doc_id": "2138",
+            "title": "Albert Einstein"
+          },
+          {
+            "chunk_id": 18777,
+            "doc_id": "2138",
+            "title": "Albert Einstein"
+          },
+          {
+            "chunk_id": 34795,
+            "doc_id": "198316",
+            "title": "Wolfgang Paul"
+          }
+        ]
+      }
+    },
+    "Which is the largest named ocean on Earth?": {
+      "LLM-only": "The largest named ocean on Earth is the Pacific Ocean. It covers approximately 63 million square kilometers (24.4 million square miles) and is larger than all of the other world's oceans combined.",
+      "RAG": {
+        "answer": "The Pacific Ocean is the largest named ocean on Earth.",
+        "top_5": [
+          {
+            "chunk_id": 41818,
+            "doc_id": "1975",
+            "title": "Pacific Ocean"
+          },
+          {
+            "chunk_id": 41737,
+            "doc_id": "1936",
+            "title": "Atlantic Ocean"
+          },
+          {
+            "chunk_id": 11778,
+            "doc_id": "109711",
+            "title": "World Ocean"
+          },
+          {
+            "chunk_id": 16149,
+            "doc_id": "44491",
+            "title": "Caspian Sea"
+          },
+          {
+            "chunk_id": 47225,
+            "doc_id": "21357",
+            "title": "Continental shelf"
+          }
+        ]
+      },
+      "k=64": {
+        "answer": "The Pacific Ocean is the largest named ocean on Earth.",
+        "top_5": [
+          {
+            "chunk_id": 41818,
+            "doc_id": "1975",
+            "title": "Pacific Ocean"
+          },
+          {
+            "chunk_id": 41737,
+            "doc_id": "1936",
+            "title": "Atlantic Ocean"
+          },
+          {
+            "chunk_id": 11778,
+            "doc_id": "109711",
+            "title": "World Ocean"
+          },
+          {
+            "chunk_id": 16149,
+            "doc_id": "44491",
+            "title": "Caspian Sea"
+          },
+          {
+            "chunk_id": 41854,
+            "doc_id": "1978",
+            "title": "Indian Ocean"
+          }
+        ]
+      },
+      "Prompt ngắn": {
+        "answer": "The Pacific Ocean is the largest named ocean on Earth.",
+        "top_5": [
+          {
+            "chunk_id": 41818,
+            "doc_id": "1975",
+            "title": "Pacific Ocean"
+          },
+          {
+            "chunk_id": 41737,
+            "doc_id": "1936",
+            "title": "Atlantic Ocean"
+          },
+          {
+            "chunk_id": 11778,
+            "doc_id": "109711",
+            "title": "World Ocean"
+          },
+          {
+            "chunk_id": 16149,
+            "doc_id": "44491",
+            "title": "Caspian Sea"
+          },
+          {
+            "chunk_id": 47225,
+            "doc_id": "21357",
+            "title": "Continental shelf"
+          }
+        ]
+      },
+      "Tắt rerank": {
+        "answer": "The Pacific Ocean is the largest named ocean on Earth.",
+        "top_5": [
+          {
+            "chunk_id": 47225,
+            "doc_id": "21357",
+            "title": "Continental shelf"
+          },
+          {
+            "chunk_id": 41737,
+            "doc_id": "1936",
+            "title": "Atlantic Ocean"
+          },
+          {
+            "chunk_id": 41818,
+            "doc_id": "1975",
+            "title": "Pacific Ocean"
+          },
+          {
+            "chunk_id": 36210,
+            "doc_id": "280703",
+            "title": "Iapetus Ocean"
+          },
+          {
+            "chunk_id": 11778,
+            "doc_id": "109711",
+            "title": "World Ocean"
+          }
+        ]
+      }
+    },
+    "Why does Chinese New Year fall on different Gregorian dates?": {
+      "LLM-only": "The Chinese New Year, also known as the Spring Festival, is based on the lunar calendar, which is a 12-year cycle of the twelve terrestrial branches (also called \"earthly branches\") and the 10 heavenly stems. This calendar determines the date for the Chinese New Year each year. However, the Gregorian calendar, which is used internationally, is a solar calendar based on the Earth's revolution around the Sun.\n\nThe reason why Chinese New Year falls on different Gregorian dates each year is because the lunar calendar and the solar calendar do not align perfectly. The lunar calendar has a fixed length of 354 or 355 days, while the solar calendar, which is used in the Gregorian calendar, has an average length of 365.2425 days per year. As a result, the two calendars drift apart by about 11 to 12 days every 12 years.\n\nTo synchronize the Chinese New Year with the Gregorian calendar, the Chinese government uses a method called the \"Lunar-Solar Calendar System.\" In this system, the Chinese New Year is adjusted to fall within the same Gregorian month each year. This adjustment ensures that the Chinese New Year always occurs during the same season, typically",
+      "RAG": {
+        "answer": "Chinese New Year falls on different Gregorian dates because the Chinese calendar uses a lunar calendar, which is based on the phases of the moon, while the Gregorian calendar is solar and has a fixed length of 365.2425 days. The difference in lengths between the lunar and solar calendars causes the Chinese New Year to shift each year within its traditional range of January 21 to February 20.",
+        "top_5": [
+          {
+            "chunk_id": 4,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 12,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 11,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 5,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 40789,
+            "doc_id": "600",
+            "title": "People's Republic of China"
+          }
+        ]
+      },
+      "k=64": {
+        "answer": "Chinese New Year falls on different Gregorian dates because the Chinese calendar uses a lunar calendar, which is based on the phases of the moon, while the Gregorian calendar is solar and has a fixed length of 365.2425 days. The difference in lengths between the lunar and solar calendars causes the Chinese New Year to shift each year within its traditional range of January 21 to February 20.",
+        "top_5": [
+          {
+            "chunk_id": 4,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 12,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 11,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 5,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 40789,
+            "doc_id": "600",
+            "title": "People's Republic of China"
+          }
+        ]
+      },
+      "Prompt ngắn": {
+        "answer": "Chinese New Year falls on different Gregorian dates because the Chinese calendar uses the lunar cycle, while the Gregorian calendar is solar-based, leading to a discrepancy that causes the holiday to move each year within its range of January 21 to February 20.",
+        "top_5": [
+          {
+            "chunk_id": 4,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 12,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 11,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 5,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 40789,
+            "doc_id": "600",
+            "title": "People's Republic of China"
+          }
+        ]
+      },
+      "Tắt rerank": {
+        "answer": "Chinese New Year falls on different Gregorian dates because the Chinese calendar uses the lunar cycle, while the Gregorian calendar is solar. The Chinese calendar adds a 13th month occasionally to align with the solar year, causing the Chinese New Year to move to different days each year within its traditional range of January 21 to February 20.",
+        "top_5": [
+          {
+            "chunk_id": 12,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 11,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 4,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 7,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          },
+          {
+            "chunk_id": 5,
+            "doc_id": "84801",
+            "title": "Chinese New Year"
+          }
+        ]
+      }
+    },
+    "Who won the Eurovision Song Contest in 2024?": {
+      "LLM-only": "I apologize, but I don't have information about the Eurovision Song Contest from 2024 as it hasn't taken place yet. As of my last update in October 2023, the most recent Eurovision Song Contest was held in May 2023 in Turin, Italy, where the winner was Conchita Wurst representing Austria with the song \"Satellite\". Eurovision 2024 will take place in Azerbaijan, and the winner will be announced at the end of May 2024. Please check the official Eurovision website for the latest information on the 2024 winner.",
+      "RAG": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 26786,
+            "doc_id": "49363",
+            "title": "Ruslana"
+          },
+          {
+            "chunk_id": 8326,
+            "doc_id": "76588",
+            "title": "Jakten på Billie Jo"
+          },
+          {
+            "chunk_id": 11556,
+            "doc_id": "109311",
+            "title": "Dima Bilan"
+          },
+          {
+            "chunk_id": 9199,
+            "doc_id": "5000",
+            "title": "Serbia"
+          },
+          {
+            "chunk_id": 20762,
+            "doc_id": "9315",
+            "title": "ABBA"
+          }
+        ]
+      },
+      "k=64": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 26786,
+            "doc_id": "49363",
+            "title": "Ruslana"
+          },
+          {
+            "chunk_id": 8326,
+            "doc_id": "76588",
+            "title": "Jakten på Billie Jo"
+          },
+          {
+            "chunk_id": 11556,
+            "doc_id": "109311",
+            "title": "Dima Bilan"
+          },
+          {
+            "chunk_id": 9199,
+            "doc_id": "5000",
+            "title": "Serbia"
+          },
+          {
+            "chunk_id": 20762,
+            "doc_id": "9315",
+            "title": "ABBA"
+          }
+        ]
+      },
+      "Prompt ngắn": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 26786,
+            "doc_id": "49363",
+            "title": "Ruslana"
+          },
+          {
+            "chunk_id": 8326,
+            "doc_id": "76588",
+            "title": "Jakten på Billie Jo"
+          },
+          {
+            "chunk_id": 11556,
+            "doc_id": "109311",
+            "title": "Dima Bilan"
+          },
+          {
+            "chunk_id": 9199,
+            "doc_id": "5000",
+            "title": "Serbia"
+          },
+          {
+            "chunk_id": 20762,
+            "doc_id": "9315",
+            "title": "ABBA"
+          }
+        ]
+      },
+      "Tắt rerank": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 11556,
+            "doc_id": "109311",
+            "title": "Dima Bilan"
+          },
+          {
+            "chunk_id": 55211,
+            "doc_id": "275143",
+            "title": "Charles Blanvillain"
+          },
+          {
+            "chunk_id": 9199,
+            "doc_id": "5000",
+            "title": "Serbia"
+          },
+          {
+            "chunk_id": 10920,
+            "doc_id": "20548",
+            "title": "Baku"
+          },
+          {
+            "chunk_id": 55212,
+            "doc_id": "275143",
+            "title": "Charles Blanvillain"
+          }
+        ]
+      }
+    },
+    "What was the first sentence in my private diary on 1 January 2024?": {
+      "LLM-only": "I'm sorry, but as an AI, I don't have access to your personal information or the contents of your private diary. You would need to check your actual diary for the first sentence written on January 1, 2024.",
+      "RAG": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 38354,
+            "doc_id": "79225",
+            "title": "Samuel Pepys"
+          },
+          {
+            "chunk_id": 5908,
+            "doc_id": "209520",
+            "title": "1st millennium"
+          },
+          {
+            "chunk_id": 50774,
+            "doc_id": "222441",
+            "title": "2nd millennium"
+          },
+          {
+            "chunk_id": 42372,
+            "doc_id": "54213",
+            "title": "Gettysburg Address"
+          },
+          {
+            "chunk_id": 6140,
+            "doc_id": "210191",
+            "title": "Common scold"
+          }
+        ]
+      },
+      "k=64": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 38354,
+            "doc_id": "79225",
+            "title": "Samuel Pepys"
+          },
+          {
+            "chunk_id": 50538,
+            "doc_id": "221991",
+            "title": "3rd millennium"
+          },
+          {
+            "chunk_id": 5908,
+            "doc_id": "209520",
+            "title": "1st millennium"
+          },
+          {
+            "chunk_id": 50774,
+            "doc_id": "222441",
+            "title": "2nd millennium"
+          },
+          {
+            "chunk_id": 42376,
+            "doc_id": "54213",
+            "title": "Gettysburg Address"
+          }
+        ]
+      },
+      "Prompt ngắn": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 38354,
+            "doc_id": "79225",
+            "title": "Samuel Pepys"
+          },
+          {
+            "chunk_id": 5908,
+            "doc_id": "209520",
+            "title": "1st millennium"
+          },
+          {
+            "chunk_id": 50774,
+            "doc_id": "222441",
+            "title": "2nd millennium"
+          },
+          {
+            "chunk_id": 42372,
+            "doc_id": "54213",
+            "title": "Gettysburg Address"
+          },
+          {
+            "chunk_id": 6140,
+            "doc_id": "210191",
+            "title": "Common scold"
+          }
+        ]
+      },
+      "Tắt rerank": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 29644,
+            "doc_id": "128734",
+            "title": "John Peisley"
+          },
+          {
+            "chunk_id": 31173,
+            "doc_id": "242379",
+            "title": "Edward Everett"
+          },
+          {
+            "chunk_id": 26659,
+            "doc_id": "49008",
+            "title": "Funeral Blues"
+          },
+          {
+            "chunk_id": 9132,
+            "doc_id": "4964",
+            "title": "Homer"
+          },
+          {
+            "chunk_id": 56201,
+            "doc_id": "216103",
+            "title": "Second Epistle to the Thessalonians"
+          }
+        ]
+      }
+    }
+  },
+  "rerank": {
+    "What is Covid-19?": {
+      "off": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 5680,
+            "doc_id": "208863",
+            "title": "Dwayne Johnson"
+          },
+          {
+            "chunk_id": 921,
+            "doc_id": "86415",
+            "title": "NVIDIA"
+          },
+          {
+            "chunk_id": 923,
+            "doc_id": "86415",
+            "title": "NVIDIA"
+          },
+          {
+            "chunk_id": 922,
+            "doc_id": "86415",
+            "title": "NVIDIA"
+          },
+          {
+            "chunk_id": 4822,
+            "doc_id": "263236",
+            "title": "Cobalt(III) fluoride"
+          }
+        ]
+      },
+      "on": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 5680,
+            "doc_id": "208863",
+            "title": "Dwayne Johnson"
+          },
+          {
+            "chunk_id": 45326,
+            "doc_id": "24921",
+            "title": "Albert II, Prince of Monaco"
+          },
+          {
+            "chunk_id": 921,
+            "doc_id": "86415",
+            "title": "NVIDIA"
+          },
+          {
+            "chunk_id": 3603,
+            "doc_id": "260322",
+            "title": "Renault 21"
+          },
+          {
+            "chunk_id": 5977,
+            "doc_id": "209788",
+            "title": "Qviding FIF"
+          }
+        ]
+      }
+    },
+    "What is the latest model from OpenAI?": {
+      "off": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 28450,
+            "doc_id": "126533",
+            "title": "OpenOffice Base"
+          },
+          {
+            "chunk_id": 23347,
+            "doc_id": "37837",
+            "title": "The Legend of Zelda: Ocarina of Time"
+          },
+          {
+            "chunk_id": 23346,
+            "doc_id": "37837",
+            "title": "The Legend of Zelda: Ocarina of Time"
+          },
+          {
+            "chunk_id": 53186,
+            "doc_id": "35789",
+            "title": "SuSE Linux"
+          },
+          {
+            "chunk_id": 12246,
+            "doc_id": "110512",
+            "title": "IMac"
+          }
+        ]
+      },
+      "on": {
+        "answer": "I do not know",
+        "top_5": [
+          {
+            "chunk_id": 54663,
+            "doc_id": "274183",
+            "title": "Renault Espace"
+          },
+          {
+            "chunk_id": 12246,
+            "doc_id": "110512",
+            "title": "IMac"
+          },
+          {
+            "chunk_id": 28450,
+            "doc_id": "126533",
+            "title": "OpenOffice Base"
+          },
+          {
+            "chunk_id": 50905,
+            "doc_id": "222958",
+            "title": "Audi A3"
+          },
+          {
+            "chunk_id": 3394,
+            "doc_id": "259938",
+            "title": "Toyota Sienna"
+          }
+        ]
+      }
+    },
+    "Who invented the telephone?": {
+      "off": {
+        "answer": "Alexander Graham Bell invented the telephone.",
+        "top_5": [
+          {
+            "chunk_id": 46444,
+            "doc_id": "26786",
+            "title": "Mobile phone"
+          },
+          {
+            "chunk_id": 9002,
+            "doc_id": "4864",
+            "title": "Edinburgh"
+          },
+          {
+            "chunk_id": 5295,
+            "doc_id": "207977",
+            "title": "Telus"
+          },
+          {
+            "chunk_id": 46445,
+            "doc_id": "26786",
+            "title": "Mobile phone"
+          },
+          {
+            "chunk_id": 20509,
+            "doc_id": "9132",
+            "title": "Vacuum tube"
+          }
+        ]
+      },
+      "on": {
+        "answer": "Alexander Graham Bell invented the telephone.",
+        "top_5": [
+          {
+            "chunk_id": 9002,
+            "doc_id": "4864",
+            "title": "Edinburgh"
+          },
+          {
+            "chunk_id": 46444,
+            "doc_id": "26786",
+            "title": "Mobile phone"
+          },
+          {
+            "chunk_id": 20509,
+            "doc_id": "9132",
+            "title": "Vacuum tube"
+          },
+          {
+            "chunk_id": 16644,
+            "doc_id": "8584",
+            "title": "Radio"
+          },
+          {
+            "chunk_id": 53538,
+            "doc_id": "36707",
+            "title": "Joel Engel"
+          }
+        ]
+      }
+    }
+  },
+  "chunking": {
+    "fixed 100 / overlap 20": {
+      "chunks": 58039,
+      "index_bytes": 89147949,
+      "assessment": [
+        "3/5",
+        "3 đúng ý chính, 2 từ chối"
+      ],
+      "queries": {
+        "In what year did Albert Einstein receive the Nobel Prize in Physics?": {
+          "answer": "1921",
+          "top_5": [
+            {
+              "chunk_id": 18728,
+              "doc_id": "2138",
+              "title": "Albert Einstein"
+            },
+            {
+              "chunk_id": 20711,
+              "doc_id": "9254",
+              "title": "Special relativity"
+            },
+            {
+              "chunk_id": 18740,
+              "doc_id": "2138",
+              "title": "Albert Einstein"
+            },
+            {
+              "chunk_id": 34797,
+              "doc_id": "198316",
+              "title": "Wolfgang Paul"
+            },
+            {
+              "chunk_id": 42466,
+              "doc_id": "54370",
+              "title": "Niels Bohr"
+            }
+          ]
+        },
+        "Which is the largest named ocean on Earth?": {
+          "answer": "The Pacific Ocean is the largest named ocean on Earth.",
+          "top_5": [
+            {
+              "chunk_id": 41818,
+              "doc_id": "1975",
+              "title": "Pacific Ocean"
+            },
+            {
+              "chunk_id": 41737,
+              "doc_id": "1936",
+              "title": "Atlantic Ocean"
+            },
+            {
+              "chunk_id": 11778,
+              "doc_id": "109711",
+              "title": "World Ocean"
+            },
+            {
+              "chunk_id": 16149,
+              "doc_id": "44491",
+              "title": "Caspian Sea"
+            },
+            {
+              "chunk_id": 47225,
+              "doc_id": "21357",
+              "title": "Continental shelf"
+            }
+          ]
+        },
+        "Why does Chinese New Year fall on different Gregorian dates?": {
+          "answer": "Chinese New Year falls on different Gregorian dates because the Chinese calendar uses a lunar calendar, which is based on the phases of the moon, while the Gregorian calendar is solar and has a fixed length of 365.2425 days. The difference in lengths between the lunar and solar calendars causes the Chinese New Year to shift each year within its traditional range of January 21 to February 20.",
+          "top_5": [
+            {
+              "chunk_id": 4,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            },
+            {
+              "chunk_id": 12,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            },
+            {
+              "chunk_id": 11,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            },
+            {
+              "chunk_id": 5,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            },
+            {
+              "chunk_id": 40789,
+              "doc_id": "600",
+              "title": "People's Republic of China"
+            }
+          ]
+        },
+        "Who won the Eurovision Song Contest in 2024?": {
+          "answer": "I do not know",
+          "top_5": [
+            {
+              "chunk_id": 26786,
+              "doc_id": "49363",
+              "title": "Ruslana"
+            },
+            {
+              "chunk_id": 8326,
+              "doc_id": "76588",
+              "title": "Jakten på Billie Jo"
+            },
+            {
+              "chunk_id": 11556,
+              "doc_id": "109311",
+              "title": "Dima Bilan"
+            },
+            {
+              "chunk_id": 9199,
+              "doc_id": "5000",
+              "title": "Serbia"
+            },
+            {
+              "chunk_id": 20762,
+              "doc_id": "9315",
+              "title": "ABBA"
+            }
+          ]
+        },
+        "What was the first sentence in my private diary on 1 January 2024?": {
+          "answer": "I do not know",
+          "top_5": [
+            {
+              "chunk_id": 38354,
+              "doc_id": "79225",
+              "title": "Samuel Pepys"
+            },
+            {
+              "chunk_id": 5908,
+              "doc_id": "209520",
+              "title": "1st millennium"
+            },
+            {
+              "chunk_id": 50774,
+              "doc_id": "222441",
+              "title": "2nd millennium"
+            },
+            {
+              "chunk_id": 42372,
+              "doc_id": "54213",
+              "title": "Gettysburg Address"
+            },
+            {
+              "chunk_id": 6140,
+              "doc_id": "210191",
+              "title": "Common scold"
+            }
+          ]
+        }
+      }
+    },
+    "paragraph": {
+      "chunks": 74741,
+      "index_bytes": 114802221,
+      "assessment": [
+        "3/5",
+        "3 đúng ý chính, 2 từ chối"
+      ],
+      "queries": {
+        "In what year did Albert Einstein receive the Nobel Prize in Physics?": {
+          "answer": "1921",
+          "top_5": [
+            {
+              "chunk_id": 24006,
+              "doc_id": "2138",
+              "title": "Albert Einstein"
+            },
+            {
+              "chunk_id": 26560,
+              "doc_id": "9254",
+              "title": "Special relativity"
+            },
+            {
+              "chunk_id": 24020,
+              "doc_id": "2138",
+              "title": "Albert Einstein"
+            },
+            {
+              "chunk_id": 72097,
+              "doc_id": "215955",
+              "title": "Atomic clock"
+            },
+            {
+              "chunk_id": 44287,
+              "doc_id": "198316",
+              "title": "Wolfgang Paul"
+            }
+          ]
+        },
+        "Which is the largest named ocean on Earth?": {
+          "answer": "The Pacific Ocean is the largest named ocean on Earth.",
+          "top_5": [
+            {
+              "chunk_id": 53360,
+              "doc_id": "1975",
+              "title": "Pacific Ocean"
+            },
+            {
+              "chunk_id": 53245,
+              "doc_id": "1936",
+              "title": "Atlantic Ocean"
+            },
+            {
+              "chunk_id": 20738,
+              "doc_id": "44491",
+              "title": "Caspian Sea"
+            },
+            {
+              "chunk_id": 21470,
+              "doc_id": "8615",
+              "title": "Amazon River"
+            },
+            {
+              "chunk_id": 15238,
+              "doc_id": "109711",
+              "title": "World Ocean"
+            }
+          ]
+        },
+        "Why does Chinese New Year fall on different Gregorian dates?": {
+          "answer": "Chinese New Year falls on different Gregorian dates because it is based on the lunar calendar, which is synchronized with the phases of the moon, and the Gregorian calendar, which is solar-based and adjusted by the Pope Gregory XIII. The Chinese New Year moves to different days each year due to the difference in lengths between the lunar year (about 354 days) and the solar year (about 365.2425 days). To align the lunar calendar with the solar year, the Chinese calendar adds a 13th month occasionally, causing the Chinese New Year to shift to different Gregorian dates.",
+          "top_5": [
+            {
+              "chunk_id": 5,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            },
+            {
+              "chunk_id": 12,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            },
+            {
+              "chunk_id": 52006,
+              "doc_id": "600",
+              "title": "People's Republic of China"
+            },
+            {
+              "chunk_id": 10,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            },
+            {
+              "chunk_id": 49,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            }
+          ]
+        },
+        "Who won the Eurovision Song Contest in 2024?": {
+          "answer": "I do not know",
+          "top_5": [
+            {
+              "chunk_id": 11855,
+              "doc_id": "5000",
+              "title": "Serbia"
+            },
+            {
+              "chunk_id": 26624,
+              "doc_id": "9315",
+              "title": "ABBA"
+            },
+            {
+              "chunk_id": 14923,
+              "doc_id": "109311",
+              "title": "Dima Bilan"
+            },
+            {
+              "chunk_id": 12685,
+              "doc_id": "19625",
+              "title": "Nightwish"
+            },
+            {
+              "chunk_id": 34236,
+              "doc_id": "49363",
+              "title": "Ruslana"
+            }
+          ]
+        },
+        "What was the first sentence in my private diary on 1 January 2024?": {
+          "answer": "I do not know",
+          "top_5": [
+            {
+              "chunk_id": 48893,
+              "doc_id": "79225",
+              "title": "Samuel Pepys"
+            },
+            {
+              "chunk_id": 7650,
+              "doc_id": "209520",
+              "title": "1st millennium"
+            },
+            {
+              "chunk_id": 44888,
+              "doc_id": "279155",
+              "title": "Common Sense (pamphlet)"
+            },
+            {
+              "chunk_id": 53453,
+              "doc_id": "1998",
+              "title": "Coordinated Universal Time"
+            },
+            {
+              "chunk_id": 12615,
+              "doc_id": "19572",
+              "title": "Akilattirattu Ammanai"
+            }
+          ]
+        }
+      }
+    },
+    "sentence 4 / overlap 1": {
+      "chunks": 89067,
+      "index_bytes": 136806957,
+      "assessment": [
+        "3/5",
+        "3 đúng ý chính, 2 từ chối"
+      ],
+      "queries": {
+        "In what year did Albert Einstein receive the Nobel Prize in Physics?": {
+          "answer": "1921",
+          "top_5": [
+            {
+              "chunk_id": 28853,
+              "doc_id": "2138",
+              "title": "Albert Einstein"
+            },
+            {
+              "chunk_id": 32084,
+              "doc_id": "9254",
+              "title": "Special relativity"
+            },
+            {
+              "chunk_id": 28854,
+              "doc_id": "2138",
+              "title": "Albert Einstein"
+            },
+            {
+              "chunk_id": 28873,
+              "doc_id": "2138",
+              "title": "Albert Einstein"
+            },
+            {
+              "chunk_id": 32083,
+              "doc_id": "9254",
+              "title": "Special relativity"
+            }
+          ]
+        },
+        "Which is the largest named ocean on Earth?": {
+          "answer": "The Pacific Ocean is the largest named ocean on Earth.",
+          "top_5": [
+            {
+              "chunk_id": 63688,
+              "doc_id": "1975",
+              "title": "Pacific Ocean"
+            },
+            {
+              "chunk_id": 63550,
+              "doc_id": "1936",
+              "title": "Atlantic Ocean"
+            },
+            {
+              "chunk_id": 18020,
+              "doc_id": "109711",
+              "title": "World Ocean"
+            },
+            {
+              "chunk_id": 24714,
+              "doc_id": "44491",
+              "title": "Caspian Sea"
+            },
+            {
+              "chunk_id": 25601,
+              "doc_id": "8615",
+              "title": "Amazon River"
+            }
+          ]
+        },
+        "Why does Chinese New Year fall on different Gregorian dates?": {
+          "answer": "Chinese New Year falls on different Gregorian dates because it is based on the lunar calendar, which is synchronized with the cycles of the moon, and the lunar year does not perfectly align with the solar year (which is based on the Earth's revolution around the sun). This discrepancy causes the Chinese New Year to shift by about 11 days each year relative to the Gregorian calendar, resulting in its movement around the Gregorian date range of January 21 to February 20.",
+          "top_5": [
+            {
+              "chunk_id": 6,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            },
+            {
+              "chunk_id": 16,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            },
+            {
+              "chunk_id": 62016,
+              "doc_id": "600",
+              "title": "People's Republic of China"
+            },
+            {
+              "chunk_id": 7,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            },
+            {
+              "chunk_id": 13,
+              "doc_id": "84801",
+              "title": "Chinese New Year"
+            }
+          ]
+        },
+        "Who won the Eurovision Song Contest in 2024?": {
+          "answer": "I do not know",
+          "top_5": [
+            {
+              "chunk_id": 13888,
+              "doc_id": "5000",
+              "title": "Serbia"
+            },
+            {
+              "chunk_id": 17721,
+              "doc_id": "109311",
+              "title": "Dima Bilan"
+            },
+            {
+              "chunk_id": 41383,
+              "doc_id": "49363",
+              "title": "Ruslana"
+            },
+            {
+              "chunk_id": 32168,
+              "doc_id": "9315",
+              "title": "ABBA"
+            },
+            {
+              "chunk_id": 12435,
+              "doc_id": "76588",
+              "title": "Jakten på Billie Jo"
+            }
+          ]
+        },
+        "What was the first sentence in my private diary on 1 January 2024?": {
+          "answer": "I do not know",
+          "top_5": [
+            {
+              "chunk_id": 58277,
+              "doc_id": "79225",
+              "title": "Samuel Pepys"
+            },
+            {
+              "chunk_id": 4653,
+              "doc_id": "74238",
+              "title": "John Bunyan"
+            },
+            {
+              "chunk_id": 8879,
+              "doc_id": "209520",
+              "title": "1st millennium"
+            },
+            {
+              "chunk_id": 44487,
+              "doc_id": "127684",
+              "title": "The London Gazette"
+            },
+            {
+              "chunk_id": 14957,
+              "doc_id": "19572",
+              "title": "Akilattirattu Ammanai"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

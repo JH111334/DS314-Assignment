@@ -11,3 +11,4 @@ checkpoints/
 *.gz
 *.zip
 *.parquet
+rag_index/

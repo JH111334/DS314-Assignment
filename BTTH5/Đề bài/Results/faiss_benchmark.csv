@@ -1,0 +1,12 @@
+index,time_ms_1000_queries,recall_at_10
+Flat (exact),441.9,1.0
+IVFFlat (nprobe=8),55.0,0.894
+HNSW (efSearch=64),129.8,0.999
+IVF nprobe=1,32.2,0.611
+IVF nprobe=4,35.4,0.828
+IVF nprobe=16,78.7,0.939
+IVF nprobe=64,235.4,0.983
+HNSW efSearch=8,28.9,0.979
+HNSW efSearch=32,86.0,0.998
+HNSW efSearch=128,252.2,0.999
+HNSW efSearch=256,390.7,1.0
